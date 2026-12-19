@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import type { Locale } from '@/i18n/locale';
+import { SmoothScroll } from './motion/SmoothScroll';
 import { ActionBar } from './ActionBar';
 import { Footer } from './Footer';
 import { Header } from './Header';
@@ -8,7 +9,7 @@ import { SkipLink } from './SkipLink';
 
 export function SiteShell({ locale, children }: { locale: Locale; children: ReactNode }) {
   return (
-    <>
+    <SmoothScroll>
       <SkipLink locale={locale} />
       <Header locale={locale} />
       <main id="main" tabIndex={-1}>
@@ -19,6 +20,6 @@ export function SiteShell({ locale, children }: { locale: Locale; children: Reac
       </main>
       <Footer locale={locale} />
       <ActionBar locale={locale} />
-    </>
+    </SmoothScroll>
   );
 }
