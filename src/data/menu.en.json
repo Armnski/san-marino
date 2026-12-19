@@ -1,0 +1,621 @@
+{
+  "meta": {
+    "source": "public/downloads/speisekarte-san-marino.pdf",
+    "transcribed": "2026-12-19",
+    "currency": "EUR",
+    "priceNote": "All prices in euros, including statutory VAT.",
+    "disclaimer": "Subject to change; errors and misprints excepted.",
+    "deliveryNote": "Free delivery – minimum order value: €15",
+    "cateringNote": "Ask about our catering and party service with Indian and Italian specialities!",
+    "openQuestions": [
+      "Nr. 501–504 tragen im PDF ein Sternchen (*) ohne Fußnote. Bedeutung klären.",
+      "Nr. 590 Allergene im PDF als „0G)H)“ gedruckt; übernommen als G, H.",
+      "Nr. 506 Beschreibung endet im PDF mit Komma (unvollständig).",
+      "Nr. 583 „Lohblätter“ im PDF; übernommen als „Lorbeerblättern“.",
+      "Nr. 513 „Manchurin“ im PDF; Schreibweise „Manchurian“ bestätigen.",
+      "Mittagskarte: eigene Karte/Preise? Noch nicht vorhanden.",
+      "Italienische Karte: noch nicht vorhanden."
+    ]
+  },
+  "allergens": {
+    "A": "cereals containing gluten",
+    "B": "crustaceans",
+    "C": "egg",
+    "D": "soy",
+    "E": "peanuts",
+    "F": "fish",
+    "G": "milk, lactose",
+    "H": "tree nuts",
+    "I": "celery",
+    "J": "mustard",
+    "K": "sesame",
+    "L": "sulphites",
+    "M": "lupin",
+    "N": "molluscs"
+  },
+  "categories": [
+    {
+      "id": "tapas",
+      "cuisine": "indian",
+      "title": "Indian Tapas & Starters",
+      "subtitle": "All tapas come with 3 different dips: mango, tamarind and mint",
+      "items": [
+        {
+          "nr": "450",
+          "name": "Vegetarische Pakora",
+          "description": "Mixed vegetables deep-fried in chickpea batter",
+          "price": 7.9,
+          "allergens": [],
+          "vegetarian": true,
+          "veganPossible": true
+        },
+        {
+          "nr": "453",
+          "name": "Paneer Pakora",
+          "description": "Homemade fresh cheese deep-fried in chickpea batter",
+          "price": 8.9,
+          "allergens": [
+            "G"
+          ],
+          "vegetarian": true
+        },
+        {
+          "nr": "454",
+          "name": "Chicken Pakora",
+          "description": "Chicken deep-fried in chickpea batter",
+          "price": 7.9,
+          "allergens": []
+        },
+        {
+          "nr": "455",
+          "name": "Samosa",
+          "description": "Pastry parcels filled with vegetarian potato and pea filling",
+          "price": 7.9,
+          "allergens": [
+            "A"
+          ],
+          "vegetarian": true,
+          "veganPossible": true
+        }
+      ]
+    },
+    {
+      "id": "vegetarisch",
+      "cuisine": "indian",
+      "title": "Vegetarian Main Courses",
+      "subtitle": "All dishes are mildly spiced and served with rice. Hotter on request.",
+      "items": [
+        {
+          "nr": "500",
+          "name": "Gelbes Bauern-Curry",
+          "description": "(Secret recipe) Punjabi curry in farmhouse style with Indian deep-fried vegetable pakora",
+          "price": 13.9,
+          "allergens": [
+            "A",
+            "C"
+          ],
+          "vegetarian": true
+        },
+        {
+          "nr": "501",
+          "name": "Tadka Daal",
+          "description": "Hearty dark lentils cooked with fresh tomatoes and red onions in curry – well seasoned, of course",
+          "price": 12.9,
+          "allergens": [],
+          "vegetarian": true,
+          "vegan": true,
+          "asterisk": true
+        },
+        {
+          "nr": "502",
+          "name": "Daal Makhni",
+          "description": "Yellow and dark lentils cooked with fresh tomatoes and red onions in a mild butter curry",
+          "price": 12.9,
+          "allergens": [
+            "G"
+          ],
+          "vegetarian": true,
+          "spice": "mild",
+          "asterisk": true
+        },
+        {
+          "nr": "503",
+          "name": "Channa Masala",
+          "description": "Pale chickpeas with onions, tomatoes and red onions in curry",
+          "price": 13.9,
+          "allergens": [],
+          "vegetarian": true,
+          "spice": "pikant",
+          "asterisk": true
+        },
+        {
+          "nr": "504",
+          "name": "Palak Paneer",
+          "description": "Leaf spinach with homemade soft cheese",
+          "price": 14.9,
+          "allergens": [
+            "G"
+          ],
+          "vegetarian": true,
+          "spice": "mild",
+          "asterisk": true
+        },
+        {
+          "nr": "505",
+          "name": "Chili Paneer",
+          "description": "Homemade soft cheese, red pepper, green chilli, onion, cherry tomatoes and coriander in its own sauce",
+          "price": 14.9,
+          "allergens": [
+            "G"
+          ],
+          "vegetarian": true
+        },
+        {
+          "nr": "506",
+          "name": "Aloo Baingen",
+          "description": "Aubergines, potatoes, ginger, turmeric and cherry tomatoes",
+          "price": 12.9,
+          "allergens": [],
+          "vegetarian": true,
+          "spice": "pikant",
+          "note": "spicy, fried"
+        },
+        {
+          "nr": "507",
+          "name": "Paneer Tikka Masala",
+          "description": "Grilled homemade soft cheese with peppers, onions, ginger, garlic and turmeric in a fine cream sauce",
+          "price": 15.9,
+          "allergens": [
+            "G"
+          ],
+          "vegetarian": true
+        },
+        {
+          "nr": "508",
+          "name": "Butter Paneer",
+          "description": "Homemade fresh cheese with honey and almonds in a tomato cream sauce",
+          "price": 15.9,
+          "allergens": [
+            "G",
+            "H"
+          ],
+          "vegetarian": true
+        },
+        {
+          "nr": "509",
+          "name": "Veg Korma",
+          "description": "Fresh vegetables with cashews, raisins and almonds in a coconut curry cream sauce",
+          "price": 14.9,
+          "allergens": [
+            "G",
+            "H"
+          ],
+          "vegetarian": true,
+          "veganPossible": true
+        },
+        {
+          "nr": "511",
+          "name": "Bengan Paneer",
+          "description": "Homemade fresh cheese with fresh aubergines and fine spices in a curry sauce",
+          "price": 15.9,
+          "allergens": [
+            "G"
+          ],
+          "vegetarian": true
+        },
+        {
+          "nr": "512",
+          "name": "Dhaal Palak",
+          "description": "Yellow lentils with ginger and spinach, North Indian style",
+          "price": 13.9,
+          "allergens": [
+            "G"
+          ],
+          "vegetarian": true,
+          "veganPossible": true
+        },
+        {
+          "nr": "513",
+          "name": "Veg. Manchurin",
+          "description": "Vegetable balls with peppers and onions in a chilli curry sauce",
+          "price": 15.9,
+          "allergens": [
+            "G"
+          ],
+          "vegetarian": true,
+          "veganPossible": true
+        },
+        {
+          "nr": "514",
+          "name": "Matar Paneer",
+          "description": "Homemade fresh cheese with peas in a curry sauce",
+          "price": 15.9,
+          "allergens": [
+            "G"
+          ],
+          "vegetarian": true
+        },
+        {
+          "nr": "516",
+          "name": "Veg Tandoori Chap",
+          "description": "Marinated soya bean skewer from the tandoor with peppers and onions in a hearty curry sauce",
+          "price": 16.9,
+          "allergens": [],
+          "vegetarian": true,
+          "veganPossible": true
+        }
+      ]
+    },
+    {
+      "id": "chicken",
+      "cuisine": "indian",
+      "title": "Chicken Main Courses",
+      "subtitle": "All dishes are mildly spiced and served with rice. Hotter on request.",
+      "items": [
+        {
+          "nr": "550",
+          "name": "Butter Chicken",
+          "description": "Marinated grilled chicken fillet from the tandoori oven with tomatoes, cashews and raisins in a delicious fine sauce",
+          "price": 15.9,
+          "allergens": [
+            "G",
+            "H"
+          ],
+          "signature": true
+        },
+        {
+          "nr": "551",
+          "name": "Chicken Curry",
+          "description": "Grilled chicken fillet in a spicy Punjabi style",
+          "price": 15.9,
+          "allergens": []
+        },
+        {
+          "nr": "552",
+          "name": "Mango Chicken",
+          "description": "Chicken fillet with mango in a mild cream curry",
+          "price": 16.9,
+          "allergens": [
+            "G"
+          ]
+        },
+        {
+          "nr": "553",
+          "name": "Chicken Tikka Masala",
+          "description": "Chicken fillet with peppers and onions, seasoned with masala spices",
+          "price": 15.9,
+          "allergens": []
+        },
+        {
+          "nr": "554",
+          "name": "Chicken Korma",
+          "description": "Chicken fillet in coconut sauce",
+          "price": 15.9,
+          "allergens": [
+            "G",
+            "H"
+          ]
+        },
+        {
+          "nr": "555",
+          "name": "Chicken Chili",
+          "description": "Pan-fried chicken fillet with peppers, onions, green chilli, ginger, garlic and turmeric",
+          "price": 16.9,
+          "allergens": []
+        },
+        {
+          "nr": "556",
+          "name": "Chicken Saag",
+          "description": "Chicken with spinach and onions in a special spice blend",
+          "price": 15.9,
+          "allergens": []
+        },
+        {
+          "nr": "557",
+          "name": "Chicken Vindaloo",
+          "description": "Chicken fillet in a hot curry sauce with potatoes",
+          "price": 15.9,
+          "allergens": [
+            "G"
+          ],
+          "spice": "scharf"
+        },
+        {
+          "nr": "558",
+          "name": "Chicken Meethi",
+          "description": "Chicken breast fillet with fenugreek leaves in a creamy curry sauce",
+          "price": 16.9,
+          "allergens": [
+            "G"
+          ]
+        },
+        {
+          "nr": "559",
+          "name": "Chicken Jalfrezi",
+          "description": "Chicken breast fillet with onions and peppers in a special jalfrezi curry sauce",
+          "price": 16.9,
+          "allergens": []
+        },
+        {
+          "nr": "560",
+          "name": "Chicken Kashmari",
+          "description": "Chicken breast fillet with Kashmiri spices and pineapple in a yoghurt curry sauce",
+          "price": 16.9,
+          "allergens": [
+            "G"
+          ]
+        },
+        {
+          "nr": "561",
+          "name": "Chicken Karahi",
+          "description": "Chicken breast fillet with cashew nut pesto and pomegranate in a creamy curry sauce",
+          "price": 16.9,
+          "allergens": [
+            "G",
+            "H"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lamm",
+      "cuisine": "indian",
+      "title": "Lamb Main Courses",
+      "subtitle": "All dishes are mildly spiced and served with rice. Hotter on request.",
+      "items": [
+        {
+          "nr": "580",
+          "name": "Lamm Curry",
+          "description": "Lamb in a spicy Punjabi style",
+          "price": 19.9,
+          "allergens": []
+        },
+        {
+          "nr": "581",
+          "name": "Lamm Korma",
+          "description": "Lamb in coconut sauce",
+          "price": 19.9,
+          "allergens": [
+            "G",
+            "H"
+          ]
+        },
+        {
+          "nr": "582",
+          "name": "Lamm Saag",
+          "description": "Lamb with spinach and onions in a special spice blend",
+          "price": 19.9,
+          "allergens": [
+            "G",
+            "H"
+          ]
+        },
+        {
+          "nr": "583",
+          "name": "Lamm Butter Masala",
+          "description": "Lamb with bay leaves, almonds, cashews and honey in a delicious fine sauce",
+          "price": 19.9,
+          "allergens": [
+            "G",
+            "H"
+          ]
+        },
+        {
+          "nr": "584",
+          "name": "Lamm Jalfrezi",
+          "description": "Lamb with peppers and onions in a special jalfrezi curry sauce",
+          "price": 19.9,
+          "allergens": []
+        },
+        {
+          "nr": "585",
+          "name": "Lamm Bombay",
+          "description": "Lamb in a delicious fresh mint sauce",
+          "price": 19.9,
+          "allergens": []
+        },
+        {
+          "nr": "586",
+          "name": "Lamm Tikka Masala",
+          "description": "Marinated lamb from the tandoor oven with peppers and onions in a creamy curry sauce",
+          "price": 19.9,
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "id": "ente",
+      "cuisine": "indian",
+      "title": "Duck Main Courses",
+      "subtitle": "All dishes are mildly spiced and served with rice. Hotter on request.",
+      "items": [
+        {
+          "nr": "590",
+          "name": "Duck Korma",
+          "description": "Duck in coconut sauce",
+          "price": 19.9,
+          "allergens": [
+            "G",
+            "H"
+          ]
+        },
+        {
+          "nr": "591",
+          "name": "Duck Chili",
+          "description": "Duck in a spicy Punjabi style",
+          "price": 19.9,
+          "allergens": [
+            "G",
+            "H"
+          ]
+        },
+        {
+          "nr": "592",
+          "name": "Duck Saag",
+          "description": "Duck with spinach and onions in a special spice blend",
+          "price": 19.9,
+          "allergens": []
+        },
+        {
+          "nr": "593",
+          "name": "Duck Karahi",
+          "description": "Duck with peppers, onions, tomatoes and ginger in a curry chop masala",
+          "price": 19.9,
+          "allergens": []
+        },
+        {
+          "nr": "594",
+          "name": "Duck Butter",
+          "description": "Duck with almonds, cashews and honey in a delicious butter cream sauce",
+          "price": 19.9,
+          "allergens": [
+            "G",
+            "H"
+          ]
+        },
+        {
+          "nr": "595",
+          "name": "Duck Curry",
+          "description": "Duck in a fine curry sauce",
+          "price": 19.9,
+          "allergens": []
+        },
+        {
+          "nr": "596",
+          "name": "Duck Madras",
+          "description": "Duck with coconut milk and desiccated coconut in delicious South Indian tradition",
+          "price": 19.9,
+          "allergens": [
+            "H"
+          ]
+        },
+        {
+          "nr": "597",
+          "name": "Duck Bombay",
+          "description": "Duck with South Indian spices in a delicious mint curry sauce",
+          "price": 19.9,
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "id": "biryani",
+      "cuisine": "indian",
+      "title": "Biryani",
+      "items": [
+        {
+          "nr": "600",
+          "name": "Vegetarisch Biryani",
+          "description": "Fried rice with vegetables, served with raita (yoghurt side)",
+          "price": 12.9,
+          "allergens": [
+            "G"
+          ],
+          "vegetarian": true
+        },
+        {
+          "nr": "601",
+          "name": "Chicken Biryani",
+          "description": "Fried, sliced chicken fillet and fried rice with peppers and onions, served with raita (yoghurt side)",
+          "price": 14.9,
+          "allergens": [
+            "G"
+          ]
+        },
+        {
+          "nr": "602",
+          "name": "Lamm Biryani",
+          "description": "Basmati rice with lamb, fresh vegetables, nuts and fine spices",
+          "price": 18.9,
+          "allergens": [
+            "H"
+          ]
+        },
+        {
+          "nr": "603",
+          "name": "Prawn Biryani",
+          "description": "Basmati rice, prawns, fresh vegetables, raisins, nuts and fine spices",
+          "price": 18.9,
+          "allergens": [
+            "B",
+            "H"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brot",
+      "cuisine": "indian",
+      "title": "Bread & Sides",
+      "items": [
+        {
+          "nr": "611",
+          "name": "Raita",
+          "description": "Yoghurt with cucumber, tomatoes, onions and spices",
+          "price": 3.9,
+          "allergens": [
+            "G"
+          ],
+          "vegetarian": true
+        },
+        {
+          "nr": "612",
+          "name": "Garlic Naan",
+          "description": "Indian bread with butter and garlic",
+          "price": 3.5,
+          "allergens": [
+            "A",
+            "G"
+          ],
+          "vegetarian": true
+        },
+        {
+          "nr": "613",
+          "name": "Butter Naan",
+          "description": "Indian bread with butter",
+          "price": 3.5,
+          "allergens": [
+            "A",
+            "G"
+          ],
+          "vegetarian": true
+        },
+        {
+          "nr": "614",
+          "name": "Minz Chutney",
+          "description": "",
+          "price": 3.5,
+          "allergens": [],
+          "vegetarian": true
+        },
+        {
+          "nr": "616",
+          "name": "Papadam",
+          "description": "Crispy lentil bread with 3 different sauces",
+          "price": 5.9,
+          "allergens": [],
+          "vegetarian": true,
+          "veganPossible": true
+        }
+      ]
+    },
+    {
+      "id": "getraenke",
+      "cuisine": "indian",
+      "title": "Drinks",
+      "items": [
+        {
+          "nr": "610",
+          "name": "Mango Lassi",
+          "description": "",
+          "size": "0,3 l",
+          "price": 4.5,
+          "allergens": [
+            "G"
+          ],
+          "vegetarian": true
+        }
+      ]
+    }
+  ]
+}
