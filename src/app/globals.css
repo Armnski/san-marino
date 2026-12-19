@@ -10,6 +10,7 @@
   --c-accent: #D89B2B; /* never body text on --c-bg */
   --c-green: #5E6B3A;
   --c-muted: #5C4A40;
+  --c-on-bg-accent: #7A1F2B; /* accent text on a --c-bg surface */
   --c-on-fg-accent: #D89B2B; /* accent text on a --c-fg surface (footer) */
 }
 
@@ -21,6 +22,7 @@
   --c-accent: #6B6B2F;
   --c-green: #6B6B2F;
   --c-muted: #5C4A40;
+  --c-on-bg-accent: #9A4524;
   --c-on-fg-accent: #D9C77A;
 }
 
@@ -34,6 +36,7 @@ html[data-contrast="high"] [data-cuisine] {
   --c-accent: #FFD27A;
   --c-green: #C8D98A;
   --c-muted: #E0E0E0;
+  --c-on-bg-accent: #FFD27A;
   --c-on-fg-accent: #5A0F1B;
 }
 
@@ -45,6 +48,7 @@ html[data-contrast="high"] [data-cuisine] {
   --color-accent: var(--c-accent);
   --color-green: var(--c-green);
   --color-muted: var(--c-muted);
+  --color-on-bg-accent: var(--c-on-bg-accent);
   --color-on-fg-accent: var(--c-on-fg-accent);
   --font-display: var(--font-display), Georgia, serif;
   --font-sans: var(--font-text), system-ui, sans-serif;

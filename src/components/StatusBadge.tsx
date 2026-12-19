@@ -30,7 +30,7 @@ export function StatusBadge({ locale }: { locale: Locale }) {
 
   const text = status ? statusText(status, t) : formatWeeklyHours(site.hours, locale);
   const dot =
-    status?.state === 'open' ? 'bg-green' : status?.state === 'opens-later-today' ? 'bg-accent' : 'bg-primary';
+    status?.state === 'open' ? 'bg-green' : status?.state === 'opens-later-today' ? 'bg-accent' : 'bg-on-bg-accent';
 
   return (
     <span className="inline-flex items-center gap-2 rounded-full border border-fg/30 px-3 py-1 text-sm">

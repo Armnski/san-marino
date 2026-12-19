@@ -18,7 +18,7 @@ export function BrandLockup({ size = 'sm', tone = 'default' }: { size?: Size; to
   const hikImg = hasFile('hidden-indian-kitchen.svg');
   const t = text[size];
   const light = tone === 'light';
-  const accent = light ? 'text-on-fg-accent' : 'text-primary';
+  const accent = light ? 'text-on-fg-accent' : 'text-on-bg-accent';
   return (
     <span className="inline-flex flex-wrap items-center gap-x-2 gap-y-0.5 leading-none">
       {sanMarinoImg ? (
