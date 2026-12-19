@@ -10,8 +10,8 @@
 ```
 Lies docs/BRIEF.md komplett. Das ist das abgestimmte Briefing für den Neubau der
 San-Marino-Website. Nutze die GSAP-Skills (GSAP Core) und den ICM-Architect-Skill,
-falls verfügbar. Starte mit: (1) Speisekarte aus public/images/Speisekarte.pdf
-abtippen (nur Bilder, kein Text-Layer) nach src/data/menu.de.json, (2) Design-Doc
+falls verfügbar. Speisekarte ist bereits in src/data/menu.de.json abgetippt (offene Fragen dort
+unter meta.openQuestions). Weiter mit: (2) Design-Doc
 + Plan, (3) Umsetzung. Offene Punkte aus Abschnitt 12 vorher mit mir klären.
 ```
 
@@ -32,7 +32,7 @@ Mitbringen / im Projekt ablegen:
 | Mobil (laut Karte) | 0151 / 14 381 381 |
 | E-Mail | info@sanmarino-bonn.de |
 | Domain | **sanmarino-bonn.de** (vorhanden, noch kein Hosting) |
-| Online-Bestellung (eigene Bestellseite/App) | https://www.sanmarinobonn.com/ |
+| Online-Bestellung (eigene Bestellseite/App) | https://www.sanmarinobonn.com/ (vom Inhaber bestätigt) |
 | Lieferando | https://www.lieferando.de/speisekarte/san-marino-bonn |
 | Seit | **35 Jahren** am Standort |
 | Plätze | **90** gesamt |
@@ -42,8 +42,9 @@ Mitbringen / im Projekt ablegen:
 | Social | Instagram, Facebook, Google Business existieren, müssen noch eingerichtet werden → Links als Platzhalter in Config, ausblendbar |
 
 ### Öffnungszeiten
-- Laut Inhaber: **„das, was online ist, stimmt"** → Werte von der aktuellen Online-Präsenz übernehmen.
-- Bekannte Varianten (vor Launch final bestätigen):
+- **Entschieden (19.12.2026): wie im Google-Unternehmensprofil → täglich 11:30–14:30 & 17:00–22:30.** Deckt sich mit der Speisekarte-PDF.
+- Feiertage (z. B. 24.12. geschlossen laut altem Facebook-Post) als Ausnahmen in der Config pflegbar machen.
+- Frühere Varianten (nur zur Info):
   - alte Repo-Seite: täglich 11:00–14:00 & 17:00–23:00
   - Speisekarte-PDF: täglich 11:30–14:30 & 17:00–22:30
   - Inhaber mündlich: Mittagskarte 11–14 Uhr, Pause ca. 14:30–17 Uhr, ab 17 Uhr Abendkarte (meist Tageskarte)
@@ -68,6 +69,8 @@ Mitbringen / im Projekt ablegen:
 
 ### Marke
 - **San Marino × Hidden Indian Kitchen** – San Marino ist das (italienisch wirkende) Bestandslogo; „Hidden Indian Kitchen" als Sub-Brand mit eigener Schrift, damit klar ist: hinter dem italienischen Namen steckt eine indische Küche.
+- **Logo-Lockup (Entscheidung Inhaber):** aufgebaut wie die **Collab-Logos von Mangal Döner** – zwei Marken nebeneinander, getrennt durch ein großes **„×“**.
+- **Schrift „Hidden Indian Kitchen“:** Spray-/Graffiti-Charakter mit indischem Einschlag (Hindi/Devanagari- bzw. Punjabi/Gurmukhi-Anmutung, z. B. Kopfstrich-Linie). Nur für die Wortmarke, lokal eingebunden, Lizenz für Web prüfen.
 
 ---
 
@@ -211,9 +214,9 @@ Querformat **und** Hochformat, kein Blitz, natürliches/warmes Licht:
 ---
 
 ## 12. Offene Punkte (vom Inhaber zu liefern/bestätigen)
-- [ ] Finale **Öffnungszeiten** (+ Ruhetag/Feiertage?) – „was online steht"
+- [x] Finale **Öffnungszeiten**: wie Google (täglich 11:30–14:30 & 17:00–22:30); Feiertagsausnahmen noch offen
 - [ ] **Liefergebiete** (+ Mindestbestellwerte je Gebiet)
-- [ ] **Logo**-Datei + **„Hidden Indian Kitchen"-Font**
+- [ ] **Logo**-Datei + **„Hidden Indian Kitchen"-Font** (Richtung steht: Mangal-Döner-Collab-Lockup mit „ד, Spray-Font mit indischem Einschlag)
 - [ ] **Fotos** (Abschnitt 10)
 - [ ] **Italienische Karte**
 - [ ] Ist die Mittagskarte eine eigene Karte (Preise)?
