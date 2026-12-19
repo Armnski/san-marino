@@ -136,6 +136,16 @@ export const de = {
     rights: 'Alle Rechte vorbehalten.',
     tagline: 'Seit 1991 Ihr Gastgeber in Bonn-Oberkassel.',
   },
+  seo: {
+    home: { title: 'San Marino Bonn – Nordindische Küche aus dem Tandoor', description: 'Nordindische Küche aus dem Tandoor in Bonn-Oberkassel – seit 1991 Ihr Gastgeber. Täglich geöffnet, Reservierung und Bestellung telefonisch.' },
+    menu: { title: 'Speisekarte', description: 'Die komplette Speisekarte des San Marino mit Filtern für vegetarisch, vegan möglich und Allergene – Butter Chicken, Tandoori und mehr.' },
+    order: { title: 'Bestellen', description: 'Zum Mitnehmen oder nach Hause geliefert: telefonisch, im eigenen Shop oder über Lieferando bestellen. Lieferung kostenlos ab 15 € Bestellwert.' },
+    reserve: { title: 'Tisch reservieren', description: 'Reservieren Sie Ihren Tisch im San Marino in Bonn-Oberkassel – am besten telefonisch, auch für größere Gruppen und die Kegelbahn.' },
+    celebrations: { title: 'Feiern', description: 'Familienfeiern, Trauerfeiern und Firmenessen mit 90 Plätzen, Terrasse und Kegelbahn. Catering und Partyservice auf Anfrage.' },
+    contact: { title: 'Kontakt', description: 'Telefon, E-Mail und Anfahrt: San Marino, Königswinterer Straße 717, 53227 Bonn-Oberkassel. Täglich für Sie da.' },
+    legal: { title: 'Impressum', description: 'Impressum und Anbieterkennzeichnung des Restaurants San Marino, Königswinterer Straße 717, 53227 Bonn.' },
+    privacy: { title: 'Datenschutz', description: 'Datenschutzerklärung der Website des Restaurants San Marino in Bonn.' },
+  },
   weekdays: {
     mon: 'Montag',
     tue: 'Dienstag',

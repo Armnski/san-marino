@@ -138,6 +138,16 @@ export const en = {
     rights: 'All rights reserved.',
     tagline: 'Your host in Bonn-Oberkassel since 1991.',
   },
+  seo: {
+    home: { title: 'San Marino Bonn – North Indian cuisine from the tandoor', description: 'North Indian cuisine from the tandoor in Bonn-Oberkassel – your host since 1991. Open daily; reservations and orders by phone.' },
+    menu: { title: 'Menu', description: 'The full San Marino menu with filters for vegetarian, vegan on request and allergens – butter chicken, tandoori and more.' },
+    order: { title: 'Order', description: 'Takeaway or delivered to your door: order by phone, in our own shop or via Lieferando. Free delivery from a €15 order.' },
+    reserve: { title: 'Reserve a table', description: 'Reserve your table at San Marino in Bonn-Oberkassel – best by phone, also for larger groups and the bowling alley.' },
+    celebrations: { title: 'Celebrations', description: 'Family celebrations, funeral receptions and company dinners with 90 seats, terrace and bowling alley. Catering on request.' },
+    contact: { title: 'Contact', description: 'Phone, email and directions: San Marino, Königswinterer Straße 717, 53227 Bonn-Oberkassel. Here for you every day.' },
+    legal: { title: 'Legal notice', description: 'Legal notice of the San Marino restaurant, Königswinterer Straße 717, 53227 Bonn, Germany.' },
+    privacy: { title: 'Privacy policy', description: 'Privacy policy of the San Marino restaurant website in Bonn, Germany.' },
+  },
   weekdays: {
     mon: 'Monday',
     tue: 'Tuesday',
