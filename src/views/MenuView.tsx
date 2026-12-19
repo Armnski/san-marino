@@ -1,6 +1,7 @@
 import { Mandala } from '@/components/motion/Mandala';
 import { AllergenLegend } from '@/components/menu/AllergenLegend';
 import { MenuBrowser } from '@/components/menu/MenuBrowser';
+import { site } from '@/config/site';
 import { getDictionary } from '@/i18n';
 import type { Locale } from '@/i18n/locale';
 import { getMenu } from '@/lib/menu';
@@ -14,11 +15,14 @@ export function MenuView({ locale }: { locale: Locale }) {
       <Mandala variant="divider" className="text-on-bg-accent mx-auto mt-5 w-60" />
       <div className="mt-6 text-center">
         <a
-          href="/downloads/speisekarte-san-marino.pdf"
+          href={site.menuPdf.href}
           download
           className="bg-primary text-on-primary inline-flex min-h-11 items-center rounded-full px-6 font-semibold"
         >
           {t.menu.download}
+          <span className="ml-2 text-sm font-normal">
+            · {t.menu.downloadMeta.replace('{size}', site.menuPdf.sizeMb.toLocaleString(locale === 'de' ? 'de-DE' : 'en-GB', { minimumFractionDigits: 1 }))}
+          </span>
         </a>
       </div>
       <MenuBrowser categories={menu.categories} allergens={menu.allergens} locale={locale} t={t.menu} />

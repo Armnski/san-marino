@@ -1,11 +1,11 @@
 'use client';
 
-import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { getDictionary } from '@/i18n';
 import type { Locale } from '@/i18n/locale';
 import { LanguageSwitch } from './LanguageSwitch';
-import { routes, type RouteKey } from '@/i18n/routes';
+import { NavLink } from './NavLink';
+import type { RouteKey } from '@/i18n/routes';
 
 const NAV_KEYS = ['home', 'menu', 'order', 'reserve', 'celebrations', 'contact'] as const satisfies readonly RouteKey[];
 
@@ -76,13 +76,14 @@ export function NavOverlay({ locale }: { locale: Locale }) {
           <ul className="space-y-2">
             {NAV_KEYS.map((key) => (
               <li key={key}>
-                <Link
-                  href={routes[key][locale]}
+                <NavLink
+                  routeKey={key}
+                  locale={locale}
                   onClick={() => setOpen(false)}
-                  className="block min-h-11 py-2 font-display text-3xl"
+                  className="block min-h-11 py-2 font-display text-3xl aria-[current=page]:underline"
                 >
                   {t.nav[key]}
-                </Link>
+                </NavLink>
               </li>
             ))}
           </ul>

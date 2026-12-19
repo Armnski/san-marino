@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { site } from '@/config/site';
 import { getDictionary } from '@/i18n';
 import { href } from '@/i18n/routes';
@@ -69,9 +70,9 @@ export function OrderWays({
       )}
       {!full && (
         <p className="mt-6">
-          <a href={href('order', locale)} className="text-on-bg-accent inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
+          <Link href={href('order', locale)} className="text-on-bg-accent inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
             {h.orderAll}
-          </a>
+          </Link>
         </p>
       )}
     </section>

@@ -12,6 +12,11 @@ describe('restaurantJsonLd', () => {
   it('serves Indian only while the Italian flag is off', () => {
     expect(ld.servesCuisine).toEqual(['Indian']);
   });
+  it('shares one @id across locales and derives the phone from config', () => {
+    expect(ld['@id']).toBe('https://sanmarino-bonn.de/#restaurant');
+    expect(restaurantJsonLd('en')['@id']).toBe(ld['@id']);
+    expect(ld.telephone).toBe('+49228441965');
+  });
   it('links the menu in the locale', () => {
     expect(restaurantJsonLd('en').hasMenu).toBe('https://sanmarino-bonn.de/en/menu/');
   });

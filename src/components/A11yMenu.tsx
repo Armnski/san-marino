@@ -71,8 +71,9 @@ export function A11yMenu({ locale }: { locale: Locale }) {
         onClick={(e) => {
           if (e.target === e.currentTarget) close();
         }}
-        className="m-auto w-[min(92vw,26rem)] rounded-lg border border-fg/30 bg-bg p-6 text-fg backdrop:bg-black/60"
+        className="m-auto w-[min(92vw,26rem)] rounded-lg border border-fg/30 bg-bg p-0 text-fg backdrop:bg-black/60"
       >
+        <div className="p-6">
         <div className="flex items-center justify-between">
           <h2 id="a11y-title" className="font-display text-xl">
             {t.menuTitle}
@@ -126,6 +127,7 @@ export function A11yMenu({ locale }: { locale: Locale }) {
         >
           {t.reset}
         </button>
+        </div>
       </dialog>
     </>
   );
@@ -148,7 +150,7 @@ function Toggle({
         role="switch"
         checked={checked}
         onChange={(e) => onChange(e.target.checked)}
-        className="h-6 w-6 accent-[var(--c-primary)]"
+        className="h-6 w-6 accent-[var(--c-on-bg-accent)]"
       />
     </label>
   );

@@ -84,3 +84,16 @@ export function formatPrice(price: number, locale: Locale): string {
 export function countItems(categories: MenuCategory[]): number {
   return categories.reduce((n, c) => n + c.items.length, 0);
 }
+
+export type Highlight = { item: MenuItem; cat: string };
+
+/** Configured highlight dishes (site.highlights); the lead is the signature dish, else the first found. */
+export function getHighlights(locale: Locale): { lead: Highlight; rest: Highlight[] } | null {
+  const menu = getMenu(locale);
+  const found: Highlight[] = site.highlights.flatMap((nr) =>
+    menu.categories.flatMap((c) => c.items.filter((i) => i.nr === nr).map((item) => ({ item, cat: c.id }))),
+  );
+  const lead = found.find((f) => f.item.signature) ?? found[0];
+  if (!lead) return null;
+  return { lead, rest: found.filter((f) => f !== lead) };
+}

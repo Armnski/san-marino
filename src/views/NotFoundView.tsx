@@ -14,6 +14,8 @@ export function NotFoundView() {
       <ul className="mt-6 flex flex-wrap justify-center gap-x-8 gap-y-1">
         <li><Link href="/" className={link}>Startseite</Link></li>
         <li><Link href="/en/" lang="en" className={link}>Home (English)</Link></li>
+        <li><Link href="/speisekarte/" className={link}>Speisekarte</Link></li>
+        <li><Link href="/en/menu/" lang="en" className={link}>Menu (English)</Link></li>
         <li><a href={site.phone.href} className={link}>{site.phone.display}</a></li>
       </ul>
     </main>

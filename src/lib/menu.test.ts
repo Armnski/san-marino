@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import de from '@/data/menu.de.json';
 import en from '@/data/menu.en.json';
-import { countItems, filterMenu, formatPrice, getMenu, type MenuFilter } from '@/lib/menu';
+import { site } from '@/config/site';
+import { countItems, filterMenu, formatPrice, getHighlights, getMenu, type MenuFilter } from '@/lib/menu';
 
 const none: MenuFilter = { vegetarian: false, veganPossible: false, excludeAllergens: [] };
 const nrs = (cats: { items: { nr: string }[] }[]) => cats.flatMap((c) => c.items.map((i) => i.nr));
@@ -74,5 +75,22 @@ describe('countItems', () => {
     expect(countItems(all)).toBe(56);
     expect(countItems(filterMenu(all, { ...none, veganPossible: true }))).toBe(8);
     expect(countItems([])).toBe(0);
+  });
+});
+
+describe('highlights', () => {
+  it('every configured number exists in both menus', () => {
+    for (const m of [de, en]) {
+      const all = nrs(m.categories as never);
+      for (const nr of site.highlights) expect(all).toContain(nr);
+    }
+  });
+  it('the first configured highlight is the signature dish and leads', () => {
+    for (const l of ['de', 'en'] as const) {
+      const h = getHighlights(l)!;
+      expect(h.lead.item.nr).toBe(site.highlights[0]);
+      expect(h.lead.item.signature).toBe(true);
+      expect(h.rest).toHaveLength(site.highlights.length - 1);
+    }
   });
 });

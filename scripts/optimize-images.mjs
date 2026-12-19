@@ -17,7 +17,8 @@ for (const file of (await readdir(srcDir)).sort()) {
   if (!/\.(jpe?g|png)$/i.test(file)) continue;
   const input = path.join(srcDir, file);
   const meta = await sharp(input).metadata();
-  const widths = WIDTHS.filter((w) => w <= meta.width);
+  let widths = WIDTHS.filter((w) => w <= meta.width);
+  if (widths.length === 0) widths = [meta.width]; // source narrower than the smallest target
   let largest = { width: 0, height: 0 };
   for (const w of widths) {
     const img = sharp(input).resize({ width: w, withoutEnlargement: true });

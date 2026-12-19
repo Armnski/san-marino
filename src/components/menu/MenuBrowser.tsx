@@ -63,7 +63,7 @@ export function MenuBrowser({
           t={t}
         />
       </div>
-      <MenuCategoryNav categories={visible} label={t.categories} />
+      {visible.length > 0 && <MenuCategoryNav categories={visible} label={t.categories} />}
       {visible.length === 0 ? (
         <div className="py-16 text-center">
           <p className="font-display text-xl">{t.noResults}</p>

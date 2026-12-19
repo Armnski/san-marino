@@ -1,22 +1,18 @@
+import Link from 'next/link';
 import { Mandala } from '@/components/motion/Mandala';
 import { Reveal } from '@/components/motion/Reveal';
 import { getDictionary } from '@/i18n';
 import { href } from '@/i18n/routes';
 import type { Locale } from '@/i18n/locale';
-import { formatPrice, getMenu, type MenuItem } from '@/lib/menu';
-
-const NRS = ['550', '601', '504', '455'];
+import { formatPrice, getHighlights, type Highlight } from '@/lib/menu';
 
 export function Highlights({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
-  const menu = getMenu(locale);
-  const found = NRS.flatMap((nr) =>
-    menu.categories.flatMap((c) => c.items.filter((i) => i.nr === nr).map((item) => ({ item, cat: c.id }))),
-  );
-  const [lead, ...rest] = found as { item: MenuItem; cat: string }[];
-  if (!lead) return null;
+  const highlights = getHighlights(locale);
+  if (!highlights) return null;
+  const { lead, rest } = highlights;
 
-  const card = ({ item, cat }: { item: MenuItem; cat: string }, big: boolean) => (
+  const card = ({ item, cat }: Highlight, big: boolean) => (
     <li
       key={item.nr}
       className={`border-bg/30 relative flex flex-col overflow-hidden rounded-2xl border p-6 ${big ? 'md:col-span-3' : ''}`}
@@ -29,10 +25,10 @@ export function Highlights({ locale }: { locale: Locale }) {
       <p className="mt-2 max-w-prose leading-relaxed">{item.description}</p>
       <p className="mt-auto flex items-center justify-between gap-4 pt-5">
         <span className="font-display text-xl">{formatPrice(item.price, locale)}</span>
-        <a href={`${href('menu', locale)}#cat-${cat}`} className="text-on-fg-accent inline-flex min-h-11 items-center py-2 font-semibold underline underline-offset-4">
+        <Link href={`${href('menu', locale)}#cat-${cat}`} className="text-on-fg-accent inline-flex min-h-11 items-center py-2 font-semibold underline underline-offset-4">
           {t.home.toMenuItem}
           <span className="sr-only"> – {item.name}</span>
-        </a>
+        </Link>
       </p>
     </li>
   );
@@ -42,16 +38,16 @@ export function Highlights({ locale }: { locale: Locale }) {
       <div className="mx-auto max-w-6xl px-4">
         <Reveal>
           <h2 className="font-display text-3xl font-semibold md:text-4xl">{t.home.highlightsTitle}</h2>
-          <p className="mt-3 max-w-2xl text-lg">{t.home.highlightsLead}</p>
+          <p className="mt-3 max-w-2xl text-lg">{lead.item.signature ? t.home.highlightsLead.replace('{dish}', lead.item.name) : t.home.highlightsLeadPlain}</p>
         </Reveal>
         <ul className="mt-8 grid list-none gap-4 p-0 md:grid-cols-3">
           {card(lead, true)}
           {rest.map((f) => card(f, false))}
         </ul>
         <p className="mt-8">
-          <a href={href('menu', locale)} className="text-on-fg-accent inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
+          <Link href={href('menu', locale)} className="text-on-fg-accent inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
             {t.cta.menu}
-          </a>
+          </Link>
         </p>
       </div>
     </section>

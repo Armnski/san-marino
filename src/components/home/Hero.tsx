@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { BrandLockup } from '@/components/BrandLockup';
 import { Photo } from '@/components/Photo';
 import { site } from '@/config/site';
@@ -30,12 +31,12 @@ export function Hero({ locale }: { locale: Locale }) {
           <a href={site.phone.href} className={`${btn} bg-primary text-on-primary`}>
             {t.cta.call} · {site.phone.display}
           </a>
-          <a href={href('menu', locale)} className={`${btn} border-fg border-2`}>
+          <Link href={href('menu', locale)} className={`${btn} border-fg border-2`}>
             {t.cta.menu}
-          </a>
-          <a href={href('reserve', locale)} className={`${btn} border-fg border-2`}>
+          </Link>
+          <Link href={href('reserve', locale)} className={`${btn} border-fg border-2`}>
             {t.cta.reserve}
-          </a>
+          </Link>
         </div>
       </div>
     </section>

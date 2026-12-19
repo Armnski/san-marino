@@ -60,7 +60,8 @@ export function restaurantJsonLd(locale: Locale) {
     name: BRAND,
     url: absoluteUrl(href('home', locale)),
     image: absoluteUrl('/photos/og-image.jpg'),
-    telephone: '+49228441965',
+    telephone: site.phone.href.replace(/^tel:/, ''),
+    '@id': `${site.domain}/#restaurant`,
     email: site.email,
     address: {
       '@type': 'PostalAddress',

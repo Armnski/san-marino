@@ -26,8 +26,9 @@ export function Footer({ locale }: { locale: Locale }) {
         <div>
           <h2 className="font-display text-lg">{t.footer.address}</h2>
           <AddressBlock showName={false} className="mt-2" />
-          <a href={site.address.mapsUrl} className={link} rel="noopener noreferrer">
+          <a href={site.address.mapsUrl} className={link} target="_blank" rel="noopener noreferrer">
             Google Maps
+            <span className="sr-only"> ({t.home.newTab})</span>
           </a>
         </div>
         <div>

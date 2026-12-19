@@ -36,7 +36,7 @@ export function MenuCategoryNav({ categories, label }: { categories: MenuCategor
             <li key={c.id} className="shrink-0">
               <a
                 href={`#cat-${c.id}`}
-                aria-current={on ? 'true' : undefined}
+                aria-current={on ? 'location' : undefined}
                 className={`inline-flex min-h-11 items-center rounded-full border px-4 text-sm font-semibold ${
                   on ? 'bg-primary text-on-primary border-primary' : 'border-fg/40 hover:bg-fg/10'
                 }`}

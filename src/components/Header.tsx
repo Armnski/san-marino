@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { getDictionary } from '@/i18n';
 import type { Locale } from '@/i18n/locale';
 import { routes, type RouteKey } from '@/i18n/routes';
+import { NavLink } from './NavLink';
 import { A11yMenu } from './A11yMenu';
 import { BrandLockup } from './BrandLockup';
 import { LanguageSwitch } from './LanguageSwitch';
@@ -21,9 +22,9 @@ export function Header({ locale }: { locale: Locale }) {
           <ul className="flex items-center gap-5">
             {NAV_KEYS.map((key) => (
               <li key={key}>
-                <Link href={routes[key][locale]} className="inline-flex min-h-11 items-center hover:underline">
+                <NavLink routeKey={key} locale={locale} className="inline-flex min-h-11 items-center hover:underline aria-[current=page]:font-semibold aria-[current=page]:underline">
                   {t.nav[key]}
-                </Link>
+                </NavLink>
               </li>
             ))}
           </ul>
