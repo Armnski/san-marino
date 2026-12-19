@@ -36,6 +36,7 @@ export const site = {
   reservation: { googleUrl: '' },
   social: { instagram: '', facebook: '', google: '' },
   features: { italian: false, reviews: false },
+  legal: { ownerName: '', legalForm: '', vatId: '', responsible: '', hostingProvider: '' },
   seats: 90,
   since: 1991,
   priceRange: '€€',

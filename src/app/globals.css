@@ -113,3 +113,10 @@ html:has(dialog[open]) { overflow: hidden; }
 
 /* Lenis drives smooth scrolling itself; native smooth would fight it */
 html.lenis { scroll-behavior: auto; }
+
+.legal-missing {
+  border: 2px solid #b00020;
+  border-radius: 0.25rem;
+  padding: 0 0.35rem;
+  font-weight: 600;
+}

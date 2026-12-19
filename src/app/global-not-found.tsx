@@ -1,9 +1,9 @@
-import Link from 'next/link';
 import '@/app/globals.css';
 import { A11yScript } from '@/components/A11yScript';
+import { NotFoundView } from '@/views/NotFoundView';
 import { fontClasses } from '@/lib/fonts';
 
-export const metadata = { title: '404 – San Marino' };
+export const metadata = { title: 'Seite nicht gefunden / Page not found – San Marino' };
 
 export default function GlobalNotFound() {
   return (
@@ -12,8 +12,7 @@ export default function GlobalNotFound() {
         <A11yScript />
       </head>
       <body>
-        <h1>404</h1>
-        <p><Link href="/">San Marino</Link></p>
+        <NotFoundView />
       </body>
     </html>
   );
