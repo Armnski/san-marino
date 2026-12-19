@@ -4,6 +4,7 @@ import { getDictionary } from '@/i18n';
 import type { Locale } from '@/i18n/locale';
 import { routes } from '@/i18n/routes';
 import { formatWeeklyHours } from '@/lib/opening-hours';
+import { AddressBlock } from './contact/AddressBlock';
 import { BrandLockup } from './BrandLockup';
 
 export function Footer({ locale }: { locale: Locale }) {
@@ -24,11 +25,7 @@ export function Footer({ locale }: { locale: Locale }) {
         </div>
         <div>
           <h2 className="font-display text-lg">{t.footer.address}</h2>
-          <address className="mt-2 not-italic">
-            {site.address.street}
-            <br />
-            {site.address.zip} {site.address.city}
-          </address>
+          <AddressBlock showName={false} className="mt-2" />
           <a href={site.address.mapsUrl} className={link} rel="noopener noreferrer">
             Google Maps
           </a>

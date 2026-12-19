@@ -8,17 +8,14 @@ const row = 'flex min-h-12 items-center justify-between gap-4 rounded-xl border-
 export function OrderWays({
   locale,
   variant,
-  headingLevel = 'h2',
 }: {
   locale: Locale;
   variant: 'teaser' | 'full';
-  headingLevel?: 'h2' | 'h3';
 }) {
   const t = getDictionary(locale);
   const h = t.home;
   const p = t.orderPage;
   const full = variant === 'full';
-  const Heading = headingLevel;
   const min = String(site.order.minOrderEur);
   const ext = { target: '_blank', rel: 'noopener' } as const;
   const hint = (
@@ -26,9 +23,9 @@ export function OrderWays({
   );
   return (
     <section aria-labelledby="order-ways" className="mx-auto max-w-3xl px-4 py-16 md:py-20">
-      <Heading id="order-ways" className="font-display text-3xl font-semibold md:text-4xl">
+      <h2 id="order-ways" className="font-display text-3xl font-semibold md:text-4xl">
         {full ? p.waysTitle : h.orderTitle}
-      </Heading>
+      </h2>
       {!full && site.order.freeDelivery && <p className="mt-3 text-lg">{h.orderLead.replace('{min}', min)}</p>}
       <ol className="mt-6 flex list-none flex-col gap-3 p-0">
         <li>

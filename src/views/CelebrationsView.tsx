@@ -30,7 +30,7 @@ export function CelebrationsView({ locale }: { locale: Locale }) {
               {getDictionary(locale).cta.call} · {site.phone.display}
             </a>
             <a
-              href={`mailto:${site.email}?subject=${t.mailSubject}`}
+              href={`mailto:${site.email}?subject=${encodeURIComponent(t.mailSubject)}`}
               className="bg-bg text-fg inline-flex min-h-12 items-center rounded-full px-6 font-semibold"
             >
               {t.mail}
