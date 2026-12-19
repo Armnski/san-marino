@@ -61,6 +61,7 @@ export function A11yMenu({ locale }: { locale: Locale }) {
         </svg>
       </button>
       <dialog
+        data-lenis-prevent
         ref={dialogRef}
         aria-labelledby="a11y-title"
         onCancel={(e) => {

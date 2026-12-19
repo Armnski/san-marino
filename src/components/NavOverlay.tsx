@@ -51,6 +51,7 @@ export function NavOverlay({ locale }: { locale: Locale }) {
         </svg>
       </button>
       <dialog
+        data-lenis-prevent
         ref={dialogRef}
         aria-label={t.nav.mainLabel}
         onCancel={(e) => {

@@ -14,7 +14,7 @@ export function SmoothScroll({ children }: { children: ReactNode }) {
 
     const start = () => {
       if (lenis) return;
-      lenis = new Lenis();
+      lenis = new Lenis({ anchors: true });
       lenis.on('scroll', ScrollTrigger.update);
       gsap.ticker.add(tick);
       gsap.ticker.lagSmoothing(0);
@@ -26,15 +26,29 @@ export function SmoothScroll({ children }: { children: ReactNode }) {
       lenis = null;
       gsap.ticker.lagSmoothing(500, 33);
     };
-    const sync = () => (prefersReducedMotion() ? stop() : start());
+    const syncModal = () => {
+      if (!lenis) return;
+      if (document.querySelector('dialog[open]')) lenis.stop();
+      else lenis.start();
+    };
+    const sync = () => {
+      if (prefersReducedMotion()) stop();
+      else {
+        start();
+        syncModal();
+      }
+    };
 
     sync();
     const mo = new MutationObserver(sync);
     mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-motion'] });
+    const dialogs = new MutationObserver(syncModal);
+    dialogs.observe(document.body, { attributes: true, attributeFilter: ['open'], subtree: true });
     const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
     mq.addEventListener('change', sync);
     return () => {
       mo.disconnect();
+      dialogs.disconnect();
       mq.removeEventListener('change', sync);
       stop();
     };
