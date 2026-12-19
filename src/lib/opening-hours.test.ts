@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { getOpeningStatus, windowsForDate, type OpeningHours, type WeekdayKey } from './opening-hours';
+import { formatWeeklyHours, getOpeningStatus, windowsForDate, type OpeningHours, type WeekdayKey } from './opening-hours';
 import { site } from '@/config/site';
 
 const berlin = (local: string, offset = '+01:00') => new Date(`${local}:00${offset}`);
@@ -56,5 +56,24 @@ describe('windowsForDate', () => {
   it('exception beats weekly', () => {
     const h: OpeningHours = { ...hours, exceptions: { '2026-12-19': [{ open: '12:00', close: '13:00' }] } };
     expect(windowsForDate(h, '2026-12-19')).toEqual([{ open: '12:00', close: '13:00' }]);
+  });
+});
+
+describe('formatWeeklyHours', () => {
+  it('collapses identical days (de)', () => {
+    expect(formatWeeklyHours(site.hours, 'de')).toBe('Täglich 11:30–14:30 & 17:00–22:30');
+  });
+  it('collapses identical days (en)', () => {
+    expect(formatWeeklyHours(site.hours, 'en')).toBe('Daily 11:30–14:30 & 17:00–22:30');
+  });
+  it('lists per day when days differ', () => {
+    const h: OpeningHours = {
+      ...site.hours,
+      weekly: { ...site.hours.weekly, mon: [] , sun: [{ open: '12:00', close: '22:00' }] },
+    };
+    const s = formatWeeklyHours(h, 'en');
+    expect(s).toContain('Monday closed');
+    expect(s).toContain('Sunday 12:00–22:00');
+    expect(s).toContain('Tuesday 11:30–14:30 & 17:00–22:30');
   });
 });

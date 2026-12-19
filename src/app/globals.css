@@ -92,3 +92,9 @@ html[data-motion="reduce"] *::after {
   animation-iteration-count: 1 !important;
   transition-duration: 0.001ms !important;
 }
+
+/* Mobile action bar reserves space at the bottom of the page. */
+:root { --action-bar-h: calc(4rem + env(safe-area-inset-bottom, 0px)); }
+@media (max-width: 767px) {
+  body { padding-bottom: var(--action-bar-h); }
+}

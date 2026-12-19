@@ -19,11 +19,13 @@ export const de = {
     order: 'Jetzt bestellen',
   },
   status: {
-    open: 'Jetzt geöffnet',
-    opensAt: 'Geschlossen, öffnet um {time}',
-    closedOpens: 'Geschlossen, öffnet {day} um {time}',
-    tomorrow: 'morgen',
-    neutral: 'Täglich 11:30–14:30 & 17:00–22:30',
+    open: 'Jetzt geöffnet · bis {time}',
+    opensAt: 'Öffnet um {time}',
+    closedTomorrow: 'Geschlossen · öffnet morgen {time}',
+    closedOpens: 'Geschlossen · öffnet {day} {time}',
+    closedNone: 'Derzeit geschlossen',
+    daily: 'Täglich',
+    closedDay: 'geschlossen',
   },
   a11y: {
     skipToContent: 'Zum Inhalt springen',

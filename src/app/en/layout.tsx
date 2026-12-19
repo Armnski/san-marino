@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { fontClasses } from '@/lib/fonts';
 import { A11yScript } from '@/components/A11yScript';
-import { A11yMenu } from '@/components/A11yMenu';
+import { SiteShell } from '@/components/SiteShell';
 import '../globals.css';
 
 export default function RootLayout({ children }: { children: ReactNode }) {
@@ -11,9 +11,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <A11yScript />
       </head>
       <body>
-        {/* Temporary placement; Task 6 moves the trigger into the header. */}
-        <A11yMenu locale="en" />
-        {children}
+        <SiteShell locale="en">{children}</SiteShell>
       </body>
     </html>
   );

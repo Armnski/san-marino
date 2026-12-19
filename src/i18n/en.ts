@@ -21,11 +21,13 @@ export const en = {
     order: 'Order now',
   },
   status: {
-    open: 'Open now',
-    opensAt: 'Closed, opens at {time}',
-    closedOpens: 'Closed, opens {day} at {time}',
-    tomorrow: 'tomorrow',
-    neutral: 'Daily 11:30–14:30 & 17:00–22:30',
+    open: 'Open now · until {time}',
+    opensAt: 'Opens at {time}',
+    closedTomorrow: 'Closed · opens tomorrow {time}',
+    closedOpens: 'Closed · opens {day} {time}',
+    closedNone: 'Currently closed',
+    daily: 'Daily',
+    closedDay: 'closed',
   },
   a11y: {
     skipToContent: 'Skip to content',
