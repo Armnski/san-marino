@@ -6,7 +6,7 @@ import { getDictionary } from '@/i18n';
 import type { Locale } from '@/i18n/locale';
 import { alternatePath } from '@/i18n/routes';
 
-export function LanguageSwitch({ locale, className = '' }: { locale: Locale; className?: string }) {
+export function LanguageSwitch({ locale, className = 'inline-flex' }: { locale: Locale; className?: string }) {
   const pathname = usePathname();
   const t = getDictionary(locale).nav;
   const target: Locale = locale === 'de' ? 'en' : 'de';

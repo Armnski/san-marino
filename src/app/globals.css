@@ -10,6 +10,7 @@
   --c-accent: #D89B2B; /* never body text on --c-bg */
   --c-green: #5E6B3A;
   --c-muted: #5C4A40;
+  --c-on-fg-accent: #D89B2B; /* accent text on a --c-fg surface (footer) */
 }
 
 [data-cuisine="italian"] {
@@ -20,6 +21,7 @@
   --c-accent: #6B6B2F;
   --c-green: #6B6B2F;
   --c-muted: #5C4A40;
+  --c-on-fg-accent: #D9C77A;
 }
 
 /* High contrast override, wins over any cuisine. */
@@ -32,6 +34,7 @@ html[data-contrast="high"] [data-cuisine] {
   --c-accent: #FFD27A;
   --c-green: #C8D98A;
   --c-muted: #E0E0E0;
+  --c-on-fg-accent: #5A0F1B;
 }
 
 @theme inline {
@@ -42,6 +45,7 @@ html[data-contrast="high"] [data-cuisine] {
   --color-accent: var(--c-accent);
   --color-green: var(--c-green);
   --color-muted: var(--c-muted);
+  --color-on-fg-accent: var(--c-on-fg-accent);
   --font-display: var(--font-display), Georgia, serif;
   --font-sans: var(--font-text), system-ui, sans-serif;
   --font-brand: var(--font-brand), cursive;
