@@ -29,7 +29,7 @@ export function Highlights({ locale }: { locale: Locale }) {
       <p className="mt-2 max-w-prose leading-relaxed">{item.description}</p>
       <p className="mt-auto flex items-center justify-between gap-4 pt-5">
         <span className="font-display text-xl">{formatPrice(item.price, locale)}</span>
-        <a href={`${href('menu', locale)}#cat-${cat}`} className="text-on-fg-accent min-h-11 py-2 font-semibold underline underline-offset-4">
+        <a href={`${href('menu', locale)}#cat-${cat}`} className="text-on-fg-accent inline-flex min-h-11 items-center py-2 font-semibold underline underline-offset-4">
           {t.home.toMenuItem}
           <span className="sr-only"> – {item.name}</span>
         </a>
@@ -49,7 +49,7 @@ export function Highlights({ locale }: { locale: Locale }) {
           {rest.map((f) => card(f, false))}
         </ul>
         <p className="mt-8">
-          <a href={href('menu', locale)} className="text-on-fg-accent min-h-11 font-semibold underline underline-offset-4">
+          <a href={href('menu', locale)} className="text-on-fg-accent inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
             {t.cta.menu}
           </a>
         </p>
