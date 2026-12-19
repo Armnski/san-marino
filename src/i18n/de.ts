@@ -33,6 +33,8 @@ export const de = {
     highContrast: 'Hoher Kontrast',
     open: 'Barrierefreiheits-Einstellungen öffnen',
     close: 'Schließen',
+    readableFont: 'Gut lesbare Schrift',
+    reset: 'Zurücksetzen',
   },
   menu: {
     filters: 'Filter',

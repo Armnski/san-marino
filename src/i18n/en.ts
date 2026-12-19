@@ -35,6 +35,8 @@ export const en = {
     highContrast: 'High contrast',
     open: 'Open accessibility settings',
     close: 'Close',
+    readableFont: 'Easy-to-read font',
+    reset: 'Reset',
   },
   menu: {
     filters: 'Filters',
