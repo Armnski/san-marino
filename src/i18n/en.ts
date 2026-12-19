@@ -50,6 +50,12 @@ export const en = {
     download: 'Download the menu as PDF',
     houseFavourite: 'House favourite',
     allergenLegend: 'Allergens and additives',
+    hits: '{n} dishes',
+    hitsOne: '{n} dish',
+    categories: 'Categories',
+    filterLabel: 'Filter the menu',
+    withoutAllergen: 'Without allergen {code}',
+    spiceLabel: 'Spice level',
     spice: { mild: 'mild', pikant: 'medium hot', scharf: 'hot' },
   },
   footer: {

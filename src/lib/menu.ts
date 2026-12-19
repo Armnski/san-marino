@@ -18,6 +18,7 @@ export type MenuItem = {
   spice?: Spice;
   signature?: boolean;
   size?: string;
+  asterisk?: boolean;
   note?: string;
 };
 
@@ -78,4 +79,8 @@ export function formatPrice(price: number, locale: Locale): string {
     style: 'currency',
     currency: 'EUR',
   }).format(price);
+}
+
+export function countItems(categories: MenuCategory[]): number {
+  return categories.reduce((n, c) => n + c.items.length, 0);
 }

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import de from '@/data/menu.de.json';
 import en from '@/data/menu.en.json';
-import { filterMenu, formatPrice, getMenu, type MenuFilter } from '@/lib/menu';
+import { countItems, filterMenu, formatPrice, getMenu, type MenuFilter } from '@/lib/menu';
 
 const none: MenuFilter = { vegetarian: false, veganPossible: false, excludeAllergens: [] };
 const nrs = (cats: { items: { nr: string }[] }[]) => cats.flatMap((c) => c.items.map((i) => i.nr));
@@ -66,5 +66,13 @@ describe('menu data consistency', () => {
       for (const c of m.categories) for (const i of c.items) for (const a of i.allergens) expect(codes).toContain(a);
     }
     expect(Object.keys(en.allergens)).toEqual(Object.keys(de.allergens));
+  });
+});
+
+describe('countItems', () => {
+  it('counts all dishes and filtered hits', () => {
+    expect(countItems(all)).toBe(56);
+    expect(countItems(filterMenu(all, { ...none, veganPossible: true }))).toBe(8);
+    expect(countItems([])).toBe(0);
   });
 });

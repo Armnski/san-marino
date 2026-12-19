@@ -48,6 +48,12 @@ export const de = {
     download: 'Speisekarte als PDF herunterladen',
     houseFavourite: 'Empfehlung des Hauses',
     allergenLegend: 'Allergene und Zusatzstoffe',
+    hits: '{n} Gerichte',
+    hitsOne: '{n} Gericht',
+    categories: 'Kategorien',
+    filterLabel: 'Speisekarte filtern',
+    withoutAllergen: 'Ohne Allergen {code}',
+    spiceLabel: 'Scharfe Stufe',
     spice: { mild: 'mild', pikant: 'pikant', scharf: 'scharf' },
   },
   footer: {
