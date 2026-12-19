@@ -75,8 +75,14 @@ html[data-readable="true"] body {
 }
 html[data-contrast="high"] :focus-visible { outline-color: #FFD27A; }
 
+/* Kill rules apply for the OS preference and for the menu switch. */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
 }
 html[data-motion="reduce"] { scroll-behavior: auto; }
 html[data-motion="reduce"] *,
