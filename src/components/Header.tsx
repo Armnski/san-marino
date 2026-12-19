@@ -6,7 +6,6 @@ import { A11yMenu } from './A11yMenu';
 import { BrandLockup } from './BrandLockup';
 import { LanguageSwitch } from './LanguageSwitch';
 import { NavOverlay } from './NavOverlay';
-import { StatusBadge } from './StatusBadge';
 
 const NAV_KEYS = ['home', 'menu', 'order', 'reserve', 'celebrations', 'contact'] as const satisfies readonly RouteKey[];
 
@@ -14,8 +13,8 @@ export function Header({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
   return (
     <header className="border-b border-fg/15">
-      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-3">
-        <Link href={routes.home[locale]} className="min-h-11 py-1">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-x-3 px-4 py-1.5">
+        <Link href={routes.home[locale]} className="min-h-11 min-w-0 py-1">
           <BrandLockup size="sm" />
         </Link>
         <nav aria-label={t.nav.mainLabel} className="hidden md:block">
@@ -30,13 +29,10 @@ export function Header({ locale }: { locale: Locale }) {
           </ul>
         </nav>
         <div className="flex items-center gap-2">
-          <LanguageSwitch locale={locale} />
+          <LanguageSwitch locale={locale} className="hidden md:inline-flex" />
           <A11yMenu locale={locale} />
           <NavOverlay locale={locale} />
         </div>
-      </div>
-      <div className="mx-auto max-w-6xl px-4 pb-3">
-        <StatusBadge locale={locale} />
       </div>
     </header>
   );

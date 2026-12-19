@@ -19,7 +19,7 @@ export function Footer({ locale }: { locale: Locale }) {
     <footer className="bg-fg text-bg">
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-4">
         <div>
-          <BrandLockup size="sm" />
+          <BrandLockup size="sm" tone="light" />
           <p className="mt-3">{t.footer.tagline}</p>
         </div>
         <div>

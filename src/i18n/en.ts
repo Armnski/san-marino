@@ -59,7 +59,7 @@ export const en = {
     legal: 'Legal notice',
     privacy: 'Privacy policy',
     rights: 'All rights reserved.',
-    tagline: 'Your host in Bonn-Beuel since 1991.',
+    tagline: 'Your host in Bonn-Oberkassel since 1991.',
   },
   weekdays: {
     mon: 'Monday',

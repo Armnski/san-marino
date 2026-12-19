@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { getDictionary } from '@/i18n';
 import type { Locale } from '@/i18n/locale';
+import { LanguageSwitch } from './LanguageSwitch';
 import { routes, type RouteKey } from '@/i18n/routes';
 
 const NAV_KEYS = ['home', 'menu', 'order', 'reserve', 'celebrations', 'contact'] as const satisfies readonly RouteKey[];
@@ -85,6 +86,9 @@ export function NavOverlay({ locale }: { locale: Locale }) {
             ))}
           </ul>
         </nav>
+        <div className="mt-6">
+          <LanguageSwitch locale={locale} className="inline-flex" />
+        </div>
       </dialog>
     </>
   );

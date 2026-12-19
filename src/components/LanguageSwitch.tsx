@@ -6,7 +6,7 @@ import { getDictionary } from '@/i18n';
 import type { Locale } from '@/i18n/locale';
 import { alternatePath } from '@/i18n/routes';
 
-export function LanguageSwitch({ locale }: { locale: Locale }) {
+export function LanguageSwitch({ locale, className = '' }: { locale: Locale; className?: string }) {
   const pathname = usePathname();
   const t = getDictionary(locale).nav;
   const target: Locale = locale === 'de' ? 'en' : 'de';
@@ -16,7 +16,7 @@ export function LanguageSwitch({ locale }: { locale: Locale }) {
       hrefLang={target}
       lang={target}
       aria-label={t.languageLabel}
-      className="inline-flex h-11 min-w-11 items-center justify-center rounded-full border border-fg/40 px-3 text-sm font-semibold"
+      className={`h-11 min-w-11 items-center justify-center rounded-full border border-fg/40 px-3 text-sm font-semibold ${className}`}
     >
       {t.language}
     </Link>

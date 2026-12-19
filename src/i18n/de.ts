@@ -57,7 +57,7 @@ export const de = {
     legal: 'Impressum',
     privacy: 'Datenschutz',
     rights: 'Alle Rechte vorbehalten.',
-    tagline: 'Seit 1991 Ihr Gastgeber in Bonn-Beuel.',
+    tagline: 'Seit 1991 Ihr Gastgeber in Bonn-Oberkassel.',
   },
   weekdays: {
     mon: 'Montag',
