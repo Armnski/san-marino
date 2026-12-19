@@ -1,0 +1,21 @@
+{
+  "ende": {
+    "width": 1280,
+    "height": 720,
+    "widths": [
+      640,
+      1280
+    ],
+    "src": "/photos/ende-1280.webp"
+  },
+  "gastraum": {
+    "width": 1920,
+    "height": 1440,
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "src": "/photos/gastraum-1920.webp"
+  }
+}
