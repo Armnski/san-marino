@@ -39,4 +39,4 @@ export const site = {
   seats: 90,
   since: 1991,
   priceRange: '€€',
-} as const satisfies Record<string, unknown>;
+};
