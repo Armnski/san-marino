@@ -120,3 +120,7 @@ html.lenis { scroll-behavior: auto; }
   padding: 0 0.35rem;
   font-weight: 600;
 }
+
+html[data-contrast="high"] .legal-missing {
+  border-color: var(--c-on-bg-accent);
+}

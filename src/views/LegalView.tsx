@@ -50,6 +50,22 @@ export function LegalView({ locale }: { locale: Locale }) {
             E-Mail: <a href={`mailto:${site.email}`} className={link}>{site.email}</a>
           </p>
         </section>
+        {l.register.trim() && (
+          <section aria-labelledby="l-reg">
+            <h2 id="l-reg" className="font-display text-2xl font-semibold">
+              {de ? 'Registereintrag' : 'Commercial register'}
+            </h2>
+            <p className="mt-2">{l.register}</p>
+          </section>
+        )}
+        {l.supervisoryAuthority.trim() && (
+          <section aria-labelledby="l-auth">
+            <h2 id="l-auth" className="font-display text-2xl font-semibold">
+              {de ? 'Aufsichtsbehörde' : 'Supervisory authority'}
+            </h2>
+            <p className="mt-2">{l.supervisoryAuthority}</p>
+          </section>
+        )}
         <section aria-labelledby="l-vat">
           <h2 id="l-vat" className="font-display text-2xl font-semibold">
             {de ? 'Umsatzsteuer-ID' : 'VAT ID'}
@@ -73,9 +89,11 @@ export function LegalView({ locale }: { locale: Locale }) {
             {de ? 'Verbraucherstreitbeilegung' : 'Consumer dispute resolution'}
           </h2>
           <p className="mt-2">
-            {de
-              ? 'Wir sind weder bereit noch verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.'
-              : 'We are neither willing nor obliged to take part in dispute resolution proceedings before a consumer arbitration board.'}
+            <Fill
+              value={l.disputeResolution}
+              label={de ? 'Teilnahme an Streitbeilegung' : 'Participation in dispute resolution'}
+              locale={locale}
+            />
           </p>
         </section>
       </div>

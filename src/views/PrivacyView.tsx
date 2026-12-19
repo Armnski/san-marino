@@ -76,8 +76,8 @@ export function PrivacyView({ locale }: { locale: Locale }) {
             <Fill value={site.legal.hostingProvider} label={de ? 'Hosting-Anbieter' : 'Hosting provider'} locale={locale} />
             {de ? ' gehostet. ' : '. '}
             {de
-              ? 'Beim Aufruf verarbeitet der Hosting-Anbieter technisch notwendige Daten (z. B. IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browsertyp) in Server-Logfiles, um die Seite auszuliefern und die Sicherheit zu gewährleisten. Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren und stabilen Betrieb (Art. 6 Abs. 1 lit. f DSGVO). Die Logfiles werden nach kurzer Zeit gelöscht.'
-              : 'When you visit the site, the hosting provider processes technically necessary data (e.g. IP address, date and time, requested page, browser type) in server log files in order to deliver the page and ensure security. The legal basis is our legitimate interest in secure and stable operation (Art. 6(1)(f) GDPR). Log files are deleted after a short time.'}
+              ? 'Beim Aufruf verarbeitet der Hosting-Anbieter technisch notwendige Daten (z. B. IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browsertyp) in Server-Logfiles, um die Seite auszuliefern und die Sicherheit zu gewährleisten. Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren und stabilen Betrieb (Art. 6 Abs. 1 lit. f DSGVO). Die Logfiles werden gemäß den Vorgaben des Hosting-Anbieters gelöscht.'
+              : 'When you visit the site, the hosting provider processes technically necessary data (e.g. IP address, date and time, requested page, browser type) in server log files in order to deliver the page and ensure security. The legal basis is our legitimate interest in secure and stable operation (Art. 6(1)(f) GDPR). Log files are deleted in accordance with the hosting provider’s policies.'}
           </p>
         </Section>
         <Section id="p-cookies" title={de ? '3. Keine Cookies, kein Tracking' : '3. No cookies, no tracking'}>
@@ -90,8 +90,8 @@ export function PrivacyView({ locale }: { locale: Locale }) {
         <Section id="p-local" title={de ? '4. Barrierefreiheits-Einstellungen' : '4. Accessibility settings'}>
           <p>
             {de
-              ? 'Wenn Sie im Barrierefreiheits-Menü Einstellungen wählen (z. B. größere Schrift, weniger Animation), speichert Ihr Browser diese lokal im sogenannten localStorage unter dem Schlüssel „sm-a11y“. Die Daten verbleiben auf Ihrem Gerät und werden nicht an uns oder Dritte übertragen. Sie können sie jederzeit in Ihren Browser-Einstellungen löschen.'
-              : 'If you choose settings in the accessibility menu (e.g. larger text, reduced motion), your browser stores them locally in localStorage under the key “sm-a11y”. The data stays on your device and is not transmitted to us or to third parties. You can delete it at any time in your browser settings.'}
+              ? 'Wenn Sie im Barrierefreiheits-Menü Einstellungen wählen (z. B. größere Schrift, weniger Animation), speichert Ihr Browser diese lokal im sogenannten localStorage unter dem Schlüssel „sm-a11y“. Die Daten verbleiben auf Ihrem Gerät und werden nicht an uns oder Dritte übertragen. Der Zugriff auf dieses Speichermedium ist nach § 25 Abs. 2 Nr. 2 TDDDG zulässig, da er unbedingt erforderlich ist, um die von Ihnen ausdrücklich gewünschte Barrierefreiheits-Funktion bereitzustellen. Sie können die Daten jederzeit in Ihren Browser-Einstellungen löschen.'
+              : 'If you choose settings in the accessibility menu (e.g. larger text, reduced motion), your browser stores them locally in localStorage under the key “sm-a11y”. The data stays on your device and is not transmitted to us or to third parties. Under § 25(2) no. 2 TDDDG this storage is permitted because it is strictly necessary to provide the accessibility function you explicitly requested. You can delete the data at any time in your browser settings.'}
           </p>
         </Section>
         <Section id="p-fonts" title={de ? '5. Schriftarten' : '5. Fonts'}>
