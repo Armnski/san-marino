@@ -1,0 +1,155 @@
+{
+  "meta": {
+    "source": "public/downloads/speisekarte-san-marino.pdf",
+    "transcribed": "2026-12-19",
+    "currency": "EUR",
+    "priceNote": "Alle Preise in Euro inkl. der gesetzl. MwSt.",
+    "disclaimer": "Änderungen, Druckfehler und Irrtümer vorbehalten",
+    "deliveryNote": "Kostenlose Lieferung – Mindestbestellwert: 15 €",
+    "cateringNote": "Fragen Sie nach unserem Catering und Partyservice mit indischen und italienischen Spezialitäten!",
+    "openQuestions": [
+      "Nr. 501–504 tragen im PDF ein Sternchen (*) ohne Fußnote. Bedeutung klären.",
+      "Nr. 590 Allergene im PDF als „0G)H)“ gedruckt; übernommen als G, H.",
+      "Nr. 506 Beschreibung endet im PDF mit Komma (unvollständig).",
+      "Nr. 583 „Lohblätter“ im PDF; übernommen als „Lorbeerblättern“.",
+      "Nr. 513 „Manchurin“ im PDF; Schreibweise „Manchurian“ bestätigen.",
+      "Mittagskarte: eigene Karte/Preise? Noch nicht vorhanden.",
+      "Italienische Karte: noch nicht vorhanden."
+    ]
+  },
+  "allergens": {
+    "A": "glutenhaltiges Getreide",
+    "B": "Krebstiere",
+    "C": "Ei",
+    "D": "Soja",
+    "E": "Erdnüsse",
+    "F": "Fisch",
+    "G": "Milch, Laktose",
+    "H": "Schalenfrüchte",
+    "I": "Sellerie",
+    "J": "Senf",
+    "K": "Sesam",
+    "L": "Sulfite",
+    "M": "Lupine",
+    "N": "Weichtiere"
+  },
+  "categories": [
+    {
+      "id": "tapas",
+      "cuisine": "indian",
+      "title": "Indische Tapas und Vorspeisen",
+      "subtitle": "Alle Tapas mit 3 verschiedenen Dips: Mango, Tamarinde und Minze",
+      "items": [
+        { "nr": "450", "name": "Vegetarische Pakora", "description": "Gemischtes Gemüse in Kichererbsenmehl frittiert", "price": 7.90, "allergens": [], "vegetarian": true, "veganPossible": true },
+        { "nr": "453", "name": "Paneer Pakora", "description": "Hausgemachter Frischkäse in Kichererbsenmehl frittiert", "price": 8.90, "allergens": ["G"], "vegetarian": true },
+        { "nr": "454", "name": "Chicken Pakora", "description": "Hähnchenfleisch in Kichererbsenmehl frittiert", "price": 7.90, "allergens": [] },
+        { "nr": "455", "name": "Samosa", "description": "Vegetarisch gefüllte Teigtaschen mit Kartoffeln und Erbsen", "price": 7.90, "allergens": ["A"], "vegetarian": true, "veganPossible": true }
+      ]
+    },
+    {
+      "id": "vegetarisch",
+      "cuisine": "indian",
+      "title": "Vegetarische Hauptgerichte",
+      "subtitle": "Alle Gerichte sind mild gewürzt und werden mit Reisbeilage serviert. Auf Wunsch gerne scharf.",
+      "items": [
+        { "nr": "500", "name": "Gelbes Bauern-Curry", "description": "(Geheimrezeptur) Punjabi Curry nach Bauerntradition mit indischem frittiertem Pakora (Gemüse)", "price": 13.90, "allergens": ["A", "C"], "vegetarian": true },
+        { "nr": "501", "name": "Tadka Daal", "description": "Kräftige dunkle Linsen gekocht mit fr. Tomaten, roten Zwiebeln in Curry – selbstverständlich gut gewürzt", "price": 12.90, "allergens": [], "vegetarian": true, "vegan": true, "asterisk": true },
+        { "nr": "502", "name": "Daal Makhni", "description": "Gelbe & dunkle Linsen gekocht mit fr. Tomaten, roten Zwiebeln, milder Buttercurry", "price": 12.90, "allergens": ["G"], "vegetarian": true, "spice": "mild", "asterisk": true },
+        { "nr": "503", "name": "Channa Masala", "description": "Helle Kichererbsen mit Zwiebeln, Tomaten, roten Zwiebeln in Curry", "price": 13.90, "allergens": [], "vegetarian": true, "spice": "pikant", "asterisk": true },
+        { "nr": "504", "name": "Palak Paneer", "description": "Blattspinat mit selbstgemachtem Weichkäse", "price": 14.90, "allergens": ["G"], "vegetarian": true, "spice": "mild", "asterisk": true },
+        { "nr": "505", "name": "Chili Paneer", "description": "Selbstgemachter Weichkäse, rote Paprika, grüne Chili, Zwiebel, Cherrytomaten, Koriander in eigener Sauce", "price": 14.90, "allergens": ["G"], "vegetarian": true },
+        { "nr": "506", "name": "Aloo Baingen", "description": "Auberginen, Kartoffeln, Ingwer, Kurkuma, Cherrytomaten", "price": 12.90, "allergens": [], "vegetarian": true, "spice": "pikant", "note": "pikant gebraten" },
+        { "nr": "507", "name": "Paneer Tikka Masala", "description": "Gegrillter selbstgemachter Weichkäse mit Paprika, Zwiebeln, Ingwer, Knoblauch, Kurkuma in feiner Creme", "price": 15.90, "allergens": ["G"], "vegetarian": true },
+        { "nr": "508", "name": "Butter Paneer", "description": "Hausgemachter Frischkäse mit Honig und Mandeln in Tomaten-Creme-Sauce", "price": 15.90, "allergens": ["G", "H"], "vegetarian": true },
+        { "nr": "509", "name": "Veg Korma", "description": "Frisches Gemüse mit Cashews, Rosinen und Mandeln in einer Kokosnusscurrycremesoße", "price": 14.90, "allergens": ["G", "H"], "vegetarian": true, "veganPossible": true },
+        { "nr": "511", "name": "Bengan Paneer", "description": "Hausgemachter Frischkäse mit frischen Auberginen und feinen Gewürzen in einer Currysoße", "price": 15.90, "allergens": ["G"], "vegetarian": true },
+        { "nr": "512", "name": "Dhaal Palak", "description": "Gelbe Linsen mit Ingwer und Spinat nach nordindischer Art", "price": 13.90, "allergens": ["G"], "vegetarian": true, "veganPossible": true },
+        { "nr": "513", "name": "Veg. Manchurin", "description": "Gemüsebällchen mit Paprika, Zwiebeln, Chili-Currysoße", "price": 15.90, "allergens": ["G"], "vegetarian": true, "veganPossible": true },
+        { "nr": "514", "name": "Matar Paneer", "description": "Hausgemachter Frischkäse in Erbsen in einer Currysoße", "price": 15.90, "allergens": ["G"], "vegetarian": true },
+        { "nr": "516", "name": "Veg Tandoori Chap", "description": "Marinierter Sojabeanspieß aus dem Tandoor mit Paprika und Zwiebeln in einer herzhaften Currysoße", "price": 16.90, "allergens": [], "vegetarian": true, "veganPossible": true }
+      ]
+    },
+    {
+      "id": "chicken",
+      "cuisine": "indian",
+      "title": "Hauptgerichte mit Hähnchenfleisch",
+      "subtitle": "Alle Gerichte sind mild gewürzt und werden mit Reisbeilage serviert. Auf Wunsch gerne scharf.",
+      "items": [
+        { "nr": "550", "name": "Butter Chicken", "description": "Mariniertes gegrilltes Hähnchenfilet aus dem Tandoori-Ofen mit Tomaten, Cashewnüssen, Rosinen, in köstlicher feiner Sauce", "price": 15.90, "allergens": ["G", "H"], "signature": true },
+        { "nr": "551", "name": "Chicken Curry", "description": "Gegrilltes Hähnchenfilet nach pikant-würziger Punjabi Art", "price": 15.90, "allergens": [] },
+        { "nr": "552", "name": "Mango Chicken", "description": "Hähnchenfilet mit Mango in milder Creme-Curry", "price": 16.90, "allergens": ["G"] },
+        { "nr": "553", "name": "Chicken Tikka Masala", "description": "Hähnchenfilet mit Paprika und Zwiebeln, abgeschmeckt mit Masalagewürzen", "price": 15.90, "allergens": [] },
+        { "nr": "554", "name": "Chicken Korma", "description": "Hähnchenfilet in Kokosnusssauce", "price": 15.90, "allergens": ["G", "H"] },
+        { "nr": "555", "name": "Chicken Chili", "description": "Gebratenes Hähnchenfilet mit Paprika, Zwiebeln, grünem Chili, Ingwer, Knoblauch, Kurkuma", "price": 16.90, "allergens": [] },
+        { "nr": "556", "name": "Chicken Saag", "description": "Hähnchenfleisch mit Spinat und Zwiebeln in einer besonderen Gewürzmischung", "price": 15.90, "allergens": [] },
+        { "nr": "557", "name": "Chicken Vindaloo", "description": "Hähnchenfilet in scharfer Currysauce mit Kartoffeln", "price": 15.90, "allergens": ["G"], "spice": "scharf" },
+        { "nr": "558", "name": "Chicken Meethi", "description": "Hähnchenbrustfilet mit Bockshornkleeblättern in einer Currycremesoße", "price": 16.90, "allergens": ["G"] },
+        { "nr": "559", "name": "Chicken Jalfrezi", "description": "Hähnchenbrustfilet mit Zwiebeln und Paprika in einer speziellen Jalfrezi-Currysoße", "price": 16.90, "allergens": [] },
+        { "nr": "560", "name": "Chicken Kashmari", "description": "Hähnchenbrustfilet mit Kashmari-Gewürzen, Ananas in einer Joghurtcurrysoße", "price": 16.90, "allergens": ["G"] },
+        { "nr": "561", "name": "Chicken Karahi", "description": "Hähnchenbrustfilet mit Cashew-nut-Pesto, Granatapfel in einer Currycremesoße", "price": 16.90, "allergens": ["G", "H"] }
+      ]
+    },
+    {
+      "id": "lamm",
+      "cuisine": "indian",
+      "title": "Hauptgerichte mit Lammfleisch",
+      "subtitle": "Alle Gerichte sind mild gewürzt und werden mit Reisbeilage serviert. Auf Wunsch gerne scharf.",
+      "items": [
+        { "nr": "580", "name": "Lamm Curry", "description": "Lammfleisch nach pikant würziger Punjabi-Art", "price": 19.90, "allergens": [] },
+        { "nr": "581", "name": "Lamm Korma", "description": "Lammfleisch in Kokosnusssauce", "price": 19.90, "allergens": ["G", "H"] },
+        { "nr": "582", "name": "Lamm Saag", "description": "Lammfleisch mit Spinat und Zwiebeln in einer besonderen Gewürzmischung", "price": 19.90, "allergens": ["G", "H"] },
+        { "nr": "583", "name": "Lamm Butter Masala", "description": "Lammfleisch mit Lorbeerblättern, Mandeln, Cashews und Honig in einer köstlich feinen Soße", "price": 19.90, "allergens": ["G", "H"] },
+        { "nr": "584", "name": "Lamm Jalfrezi", "description": "Lammfleisch mit Paprika, Zwiebeln in einer speziellen Jalfrezi-Currysoße", "price": 19.90, "allergens": [] },
+        { "nr": "585", "name": "Lamm Bombay", "description": "Lammfleisch in einer köstlichen frischen Minzsoße", "price": 19.90, "allergens": [] },
+        { "nr": "586", "name": "Lamm Tikka Masala", "description": "Mariniertes Lammfleisch aus dem Tandoor-Ofen mit Paprika, Zwiebeln in einer Currycremesoße", "price": 19.90, "allergens": [] }
+      ]
+    },
+    {
+      "id": "ente",
+      "cuisine": "indian",
+      "title": "Hauptgerichte mit Entenfleisch",
+      "subtitle": "Alle Gerichte sind mild gewürzt und werden mit Reisbeilage serviert. Auf Wunsch gerne scharf.",
+      "items": [
+        { "nr": "590", "name": "Duck Korma", "description": "Entenfleisch in Kokosnusssauce", "price": 19.90, "allergens": ["G", "H"] },
+        { "nr": "591", "name": "Duck Chili", "description": "Entenfleisch nach pikant würziger Punjabi Art", "price": 19.90, "allergens": ["G", "H"] },
+        { "nr": "592", "name": "Duck Saag", "description": "Entenfleisch mit Spinat und Zwiebeln in einer besonderen Gewürzmischung", "price": 19.90, "allergens": [] },
+        { "nr": "593", "name": "Duck Karahi", "description": "Entenfleisch, Paprika, Zwiebeln, Tomaten, Ingwer in einem Currychopmasala", "price": 19.90, "allergens": [] },
+        { "nr": "594", "name": "Duck Butter", "description": "Entenfleisch mit Mandeln, Cashews und Honig in einer köstlichen Buttercremesoße", "price": 19.90, "allergens": ["G", "H"] },
+        { "nr": "595", "name": "Duck Curry", "description": "Entenfleisch in einer feinen Currysoße", "price": 19.90, "allergens": [] },
+        { "nr": "596", "name": "Duck Madras", "description": "Entenfleisch mit Kokosnussmilch und Kokosnussraspeln nach köstlicher südindischer Tradition", "price": 19.90, "allergens": ["H"] },
+        { "nr": "597", "name": "Duck Bombay", "description": "Entenfleisch mit südindischen Gewürzen in köstlicher Minzcurrysoße", "price": 19.90, "allergens": [] }
+      ]
+    },
+    {
+      "id": "biryani",
+      "cuisine": "indian",
+      "title": "Biryani",
+      "items": [
+        { "nr": "600", "name": "Vegetarisch Biryani", "description": "Gebratener Reis mit Gemüse, dazu Raita (Joghurtbeilage)", "price": 12.90, "allergens": ["G"], "vegetarian": true },
+        { "nr": "601", "name": "Chicken Biryani", "description": "Gebratenes & geschnetzeltes Hähnchenfilet, gebratener Reis, mit Paprika und Zwiebeln, dazu Raita (Joghurtbeilage)", "price": 14.90, "allergens": ["G"] },
+        { "nr": "602", "name": "Lamm Biryani", "description": "Basmatireis mit Lammfleisch, frischem Gemüse, Nüssen und feinen Gewürzen", "price": 18.90, "allergens": ["H"] },
+        { "nr": "603", "name": "Prawn Biryani", "description": "Basmatireis, Garnelen, fr. Gemüse, Rosinen, Nüssen, feinen Gewürzen", "price": 18.90, "allergens": ["B", "H"] }
+      ]
+    },
+    {
+      "id": "brot",
+      "cuisine": "indian",
+      "title": "Brot",
+      "items": [
+        { "nr": "611", "name": "Raita", "description": "Joghurt mit Gurken, Tomaten, Zwiebeln und Gewürzen", "price": 3.90, "allergens": ["G"], "vegetarian": true },
+        { "nr": "612", "name": "Garlic Naan", "description": "Indisches Brot mit Butter und Knoblauch", "price": 3.50, "allergens": ["A", "G"], "vegetarian": true },
+        { "nr": "613", "name": "Butter Naan", "description": "Indisches Brot mit Butter", "price": 3.50, "allergens": ["A", "G"], "vegetarian": true },
+        { "nr": "614", "name": "Minz Chutney", "description": "", "price": 3.50, "allergens": [], "vegetarian": true },
+        { "nr": "616", "name": "Papadam", "description": "Knuspriges Linsenbrot mit 3 verschiedenen Soßen", "price": 5.90, "allergens": [], "vegetarian": true, "veganPossible": true }
+      ]
+    },
+    {
+      "id": "getraenke",
+      "cuisine": "indian",
+      "title": "Getränke",
+      "items": [
+        { "nr": "610", "name": "Mango Lassi", "description": "", "size": "0,3 l", "price": 4.50, "allergens": ["G"], "vegetarian": true }
+      ]
+    }
+  ]
+}

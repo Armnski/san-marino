@@ -1,85 +1,126 @@
 @import "tailwindcss";
+@import "lenis/dist/lenis.css";
 
-@theme {
-  /* Background Colors */
-  --color-dark-bg: #282828;
-  --color-dark-card: #363636;
-  --color-dark-content: #3A3A3A;
-  
-  /* Text Colors */
-  --color-text-light: #E0D8C8;
-  --color-text-cream: #E0DED7;
-  --color-text-grey: #E0E0E0;
-  --color-text-dark: #1a1a1a;
-  
-  /* Accent Colors */
-  --color-terracotta: #8B5E4A;
-  --color-terracotta-dark: #6B4A3A;
-  --color-orange-brown: #A0522D;
-  --color-orange-section: #C06C4B;
-  --color-golden: #D4AF37;
-  
-  /* Fonts */
-  --font-serif: var(--font-playfair), Georgia, serif;
-  --font-sans: var(--font-inter), system-ui, sans-serif;
+/* Cuisine themes. Indian is the default; Italian is defined but unused (features.italian = false). */
+:root,
+[data-cuisine="indian"] {
+  --c-bg: #F6EFE3;
+  --c-fg: #2B1D16;
+  --c-primary: #7A1F2B;
+  --c-on-primary: #FFFFFF;
+  --c-accent: #D89B2B; /* never body text on --c-bg */
+  --c-green: #5E6B3A;
+  --c-muted: #5C4A40;
+  --c-on-bg-accent: #7A1F2B; /* accent text on a --c-bg surface */
+  --c-on-fg-accent: #D89B2B; /* accent text on a --c-fg surface (footer) */
 }
 
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+[data-cuisine="italian"] {
+  --c-bg: #F3EDE2;
+  --c-fg: #2A1E19;
+  --c-primary: #B5562E;
+  --c-on-primary: #FFFFFF;
+  --c-accent: #6B6B2F;
+  --c-green: #6B6B2F;
+  --c-muted: #5C4A40;
+  --c-on-bg-accent: #9A4524;
+  --c-on-fg-accent: #D9C77A;
+}
+
+/* High contrast override, wins over any cuisine. */
+html[data-contrast="high"],
+html[data-contrast="high"] [data-cuisine] {
+  --c-bg: #000000;
+  --c-fg: #FFFFFF;
+  --c-primary: #5A0F1B;
+  --c-on-primary: #FFFFFF;
+  --c-accent: #FFD27A;
+  --c-green: #C8D98A;
+  --c-muted: #E0E0E0;
+  --c-on-bg-accent: #FFD27A;
+  --c-on-fg-accent: #5A0F1B;
+}
+
+@theme inline {
+  --color-bg: var(--c-bg);
+  --color-fg: var(--c-fg);
+  --color-primary: var(--c-primary);
+  --color-on-primary: var(--c-on-primary);
+  --color-accent: var(--c-accent);
+  --color-green: var(--c-green);
+  --color-muted: var(--c-muted);
+  --color-on-bg-accent: var(--c-on-bg-accent);
+  --color-on-fg-accent: var(--c-on-fg-accent);
+  --font-display: var(--font-display), Georgia, serif;
+  --font-sans: var(--font-text), system-ui, sans-serif;
+  --font-brand: var(--font-brand), cursive;
 }
 
 html {
+  font-size: 100%;
   scroll-behavior: smooth;
 }
+html[data-font-scale="1"] { font-size: 112.5%; }
+html[data-font-scale="2"] { font-size: 125%; }
 
 body {
-  background-color: #282828;
-  color: #E0D8C8;
-  font-family: var(--font-inter), system-ui, sans-serif;
-  overflow-x: hidden;
+  background: var(--c-bg);
+  color: var(--c-fg);
+  font-family: var(--font-text), system-ui, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-playfair), Georgia, serif;
+html[data-readable="true"] body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  letter-spacing: 0.02em;
+  word-spacing: 0.08em;
+  line-height: 1.8;
 }
 
-/* Selection Styling */
-::selection {
-  background: #8B5E4A;
-  color: white;
-}
-
-/* Focus Styles for Accessibility */
 :focus-visible {
-  outline: 2px solid #8B5E4A;
+  outline: 3px solid var(--c-primary);
   outline-offset: 2px;
 }
+html[data-contrast="high"] :focus-visible { outline-color: #FFD27A; }
 
-/* Smooth transitions for interactive elements */
-a, button {
-  transition: all 0.3s ease;
+/* Kill rules apply for the OS preference and for the menu switch. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+html[data-motion="reduce"] { scroll-behavior: auto; }
+html[data-motion="reduce"] *,
+html[data-motion="reduce"] *::before,
+html[data-motion="reduce"] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
 }
 
-/* Subtle hover effect for cards */
-.card-hover {
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+/* Mobile action bar reserves space at the bottom of the page. */
+:root { --action-bar-h: calc(4rem + env(safe-area-inset-bottom, 0px)); }
+@media (max-width: 767px) {
+  body { padding-bottom: var(--action-bar-h); }
 }
 
-.card-hover:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+/* lock page scroll behind open modal dialogs */
+html:has(dialog[open]) { overflow: hidden; }
+
+/* Lenis drives smooth scrolling itself; native smooth would fight it */
+html.lenis { scroll-behavior: auto; }
+
+.legal-missing {
+  border: 2px solid #b00020;
+  border-radius: 0.25rem;
+  padding: 0 0.35rem;
+  font-weight: 600;
 }
 
-/* Fade-in animation for scroll */
-.fade-in {
-  opacity: 0 !important;
-  transform: translateY(30px);
-  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-}
-
-.fade-in-visible {
-  opacity: 1 !important;
-  transform: translateY(0);
+html[data-contrast="high"] .legal-missing {
+  border-color: var(--c-on-bg-accent);
 }

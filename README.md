@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# San Marino Bonn – Website
 
-## Getting Started
+*EN: Static bilingual (DE/EN) website for the restaurant San Marino, Bonn-Oberkassel. Next.js 16 static export. This guide is for the owner/maintainer; commands are at the end.*
 
-First, run the development server:
+## Überblick
+
+- Next.js 16 (App Router), statischer Export (`out/`), Tailwind 4, TypeScript.
+- Deutsch ohne Präfix (`/speisekarte/`), Englisch unter `/en/` (`/en/menu/`).
+- Alle Fakten (Adresse, Telefon, Zeiten, Bestell-Links …) stehen zentral in `src/config/site.ts`.
+- Texte stehen in `src/i18n/de.ts` und `src/i18n/en.ts`. Platzhalter `{years}`, `{since}`, `{seats}` werden aus `site.ts` befüllt.
+
+## Öffnungszeiten und Feiertage ändern
+
+In `src/config/site.ts`: `daily` bzw. `hours.weekly` für die Regelzeiten, `hours.exceptions` für Feiertage und Sonderfälle (Datum `YYYY-MM-DD` → Zeitfenster, leeres Array = geschlossen). Danach neu bauen und hochladen.
+
+## Speisekarte (vierteljährlich)
+
+1. `src/data/menu.de.json` **und** `src/data/menu.en.json` anpassen. `nr`, `price` und Kennzeichen (`vegetarian`, `veganPossible`, `allergens`, `spice`, `signature` …) müssen in beiden Dateien übereinstimmen – der Test `npm test` prüft das.
+2. Neue Speisekarten-PDF nach `public/downloads/speisekarte-san-marino.pdf` legen (gleicher Dateiname) und `site.menuPdf.sizeMb` in `src/config/site.ts` aktualisieren.
+3. Die Hervorhebungen auf der Startseite stehen in `site.highlights` (Liste von Gerichtsnummern). Das Gericht mit `"signature": true` wird groß dargestellt, sonst das erste der Liste. Jede Nummer muss in beiden Karten existieren (Test).
+
+## Weitere Einträge in `src/config/site.ts`
+
+- `legal` (Impressum/Datenschutz): Inhaber, Rechtsform, USt-IdNr., Verantwortlicher, Hosting-Anbieter, Streitbeilegung, Register, Aufsichtsbehörde. Leere Felder werden als Platzhalter angezeigt.
+- `social`: Instagram-, Facebook-, Google-Link (leer = nicht angezeigt).
+- `reservation.googleUrl`: Link zur Google-Reservierung (leer = nicht angezeigt).
+- `order`: Eigener Shop, Lieferando, Mindestbestellwert, Liefergebiete.
+- `seats`, `since`, `priceRange`, `features` (`italian`, `reviews`).
+
+## Fotos
+
+Originale nach `assets/photos/source/` legen, dann `npm run images`. Das erzeugt die Varianten in `public/photos/` und `src/lib/photos.generated.json`.
+
+## Befehle
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # lokale Entwicklung
+npm test         # Tests
+npm run lint
+npm run build    # erzeugt das statische Verzeichnis out/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deployment
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+`out/` auf einen beliebigen statischen Webspace hochladen. Die Seite muss **nach jeder Änderung** und **einmal jährlich** (Jahreszahl im Footer, „seit X Jahren“) neu gebaut werden.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Go-live-Checkliste
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [ ] Impressum/Datenschutz: Inhaberdaten in `site.legal` ausfüllen und rechtlich prüfen lassen.
+- [ ] Vorab-Deployment: Lighthouse/PageSpeed (mobil ≥ 95) prüfen.
+- [ ] Echte Domain eintragen (`site.domain`) und Sitemap/Canonical prüfen.
+- [ ] Angaben zu Kegelbahn und Terrasse vom Inhaber bestätigen lassen.
+- [ ] Social-Links und Google-Reservierungs-URL ergänzen (falls vorhanden).
